@@ -3,9 +3,9 @@
 cask "texoria" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.8.0"
-  sha256 arm:   "fad5a26e1c6ec482464ee46b0b2f35d666ae2f2210db2ef0065c7c11bb613220",
-         intel: "13f8c541e7e0e4756305987fc9699270130e4ae2e0c659ecffe603b966821801"
+  version "0.9.0"
+  sha256 arm:   "778fc58f9c1c55723090a50796ab9a33e91f3f595514d3c7fed0f49122bb386d",
+         intel: "53f6ddc457b20ecb8cd94c773053dde0f5ba6fe22f3c929bc011640f0fff7dad"
 
   url "https://github.com/Herbrant/TeXoria/releases/download/v#{version}/texoria-#{version}-macos-#{arch}.dmg"
   name "TeXoria"
